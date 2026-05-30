@@ -1,10 +1,46 @@
-# Assignment 01: Weather Data Analysis with MapReduce
+# Weather Data Analytics with Hadoop MapReduce
 
-**Course:** CS6500 - Big Data Analytics  
-**Student:** Gowtham Kotha  
-**Semester:** Spring 2026  
-**Date:** February 18, 2026
+A big data analytics project using Hadoop/MapReduce principles to analyze NOAA NCDC historical weather data from 1920–1940.
 
+## Project Overview
+
+This project processes over 5.4 million NOAA weather observations to identify operational weather stations, analyze temperature trends, and study seasonal climate patterns.
+
+## Technologies Used
+
+- Python
+- Hadoop Ecosystem
+- HDFS
+- MapReduce Concepts
+- Docker
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+
+## Dataset
+
+- Source: NOAA NCDC Weather Data
+- Period: 1920–1940
+- Raw Records: 5,485,027 observations
+- Weather Stations: 1,303
+- Storage: HDFS
+
+## Key Results
+
+- Filtered 4,746,937 valid weather observations
+- Identified 1,050 consistently operational weather stations
+- Removed 13.5% incomplete or invalid records
+- Analyzed yearly temperature statistics and seasonal patterns
+- Found higher temperature variability during the 1930s
+
+## Skills Demonstrated
+
+- Big Data Processing
+- Data Cleaning
+- Hadoop/HDFS Workflow
+- MapReduce-style Aggregation
+- Statistical Analysis
+- Data Visualization
 ---
 
 ## Overview
