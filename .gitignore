@@ -1,0 +1,4 @@
+ncdc_data/ 
+output/ 
+*.pyc 
+__pycache__/ 
